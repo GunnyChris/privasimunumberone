@@ -1,0 +1,41 @@
+# Ignore build output
+.next/
+
+# Dependencies
+node_modules/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env*.local
+.env
+
+# Vercel
+.vercel/
+
+# Misc
+.DS_Store
+*.pem
+
+# Test files
+**/*.test.js
+**/*.spec.js
+
+# Documentation
+**/*.md
+
+# Server files (not needed for frontend)
+server/
+backend/
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
